@@ -11,10 +11,6 @@ export default function WhyUsSection({ data }: { data: WhyUsData }) {
           <div className="reveal relative isolate min-h-96 overflow-hidden rounded-3xl lg:row-span-2">
             <Cover src={data.image} alt={data.imageAlt} sizes="(min-width:1024px) 45vw, 100vw" className="-z-10" />
             <span className="glass absolute left-6 top-6 inline-flex items-center gap-2 rounded-full px-4 py-2 text-xs"><span className="size-2 rounded-full bg-emerald-400" />{data.status}</span>
-            <div className="glass absolute bottom-6 left-6 right-6 rounded-2xl p-6 sm:right-auto">
-              <p className="font-display text-5xl">{data.highlight.value}</p>
-              <p className="mt-1 text-sm text-white/70">{data.highlight.label}</p>
-            </div>
           </div>
           {data.reasons.map(({ title: t, description: d }, i) => (
             <article key={t} className={`reveal flex min-h-64 flex-col justify-between gap-10 rounded-3xl p-7 lg:min-h-[296px] ${i === 0 ? "bg-brand" : "glass"}`}>

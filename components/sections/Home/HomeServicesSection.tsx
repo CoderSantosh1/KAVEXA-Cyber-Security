@@ -1,11 +1,10 @@
-import ResponseTile from "@/components/sections/Services/ResponseTile";
 import { ServiceCard } from "@/components/ui/Cards";
 import { Button, SectionHead } from "@/components/ui/Elements";
-import type { Figure, ListingHeading, Service } from "@/type/section";
+import type { ListingHeading, Service } from "@/type/section";
 
-/** The home page shows the first five services listed in data.json. */
-export default function HomeServicesSection({ data, services, tile }: { data: ListingHeading; services: Service[]; tile: Figure }) {
-  const [threat, cloud, identity, endpoint, pentest] = services;
+/** The home page shows the first six services listed in data.json. */
+export default function HomeServicesSection({ data, services }: { data: ListingHeading; services: Service[] }) {
+  const [threat, cloud, identity, endpoint, pentest, managed] = services;
   return (
     <section className="py-20">
       <div className="shell">
@@ -18,7 +17,7 @@ export default function HomeServicesSection({ data, services, tile }: { data: Li
         <div className="mt-5 grid gap-5 md:grid-cols-3">
           <ServiceCard service={endpoint} className="lg:min-h-[400px]" />
           <ServiceCard service={pentest} className="lg:min-h-[400px]" />
-          <ResponseTile data={tile} />
+          <ServiceCard service={managed} className="lg:min-h-[400px]" />
         </div>
       </div>
     </section>

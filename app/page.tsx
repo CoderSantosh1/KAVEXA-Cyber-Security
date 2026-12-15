@@ -22,7 +22,7 @@ export default function HomePage() {
       <HomeHero data={hero} />
       <MarqueeSection data={sections.marquee} />
       <AboutSection data={sections.about} />
-      <HomeServicesSection data={services} services={collections.services} tile={sections.responseTile} />
+      <HomeServicesSection data={services} services={collections.services} />
       <StatsSection data={sections.stats} />
       <WhyUsSection data={sections.whyUs} />
       <PlatformSection data={sections.platform} />

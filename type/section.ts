@@ -104,7 +104,6 @@ export interface WhyUsData {
   image: string;
   imageAlt: string;
   status: string;
-  highlight: Figure;
   reasons: TitledText[];
 }
 export interface PlatformData { eyebrow: string; titleLines: string[]; image: string; imageAlt: string; alerts: TitledText[] }
@@ -214,7 +213,6 @@ export interface SiteData {
     gallery: GalleryData;
     testimonials: TestimonialsData;
     faq: FaqData;
-    responseTile: Figure;
     leadForm: LeadFormData;
   };
   pages: PagesData;

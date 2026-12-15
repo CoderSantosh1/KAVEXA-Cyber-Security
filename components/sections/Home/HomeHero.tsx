@@ -7,15 +7,15 @@ export default function HomeHero({ data }: { data: HeroData }) {
   const [first, second] = data.titleLines;
   const { bars } = data.counter;
   return (
-    <section className="relative isolate flex min-h-[max(720px,100svh)] items-end overflow-hidden pt-32 lg:min-h-[980px]">
+    <section className="relative isolate flex min-h-[max(640px,100svh)] items-end overflow-hidden pt-28">
       <Cover src={data.image} alt={data.imageAlt} priority className="hero-image -z-20 object-[72%_top]" />
-      <div aria-hidden className="absolute inset-0 -z-10 bg-linear-to-t from-ink from-8% via-ink/40 via-45% to-transparent" />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-linear-to-t from-ink/90 from-0% via-ink/15 via-35% to-transparent" />
       <ParticleField variant="globe" className="-z-10 inset-y-0 right-0 w-full opacity-45 lg:w-[62%] lg:opacity-90" />
-      <div className="shell stagger flex flex-col gap-10 pb-16 lg:pb-28 min-[1340px]:flex-row min-[1340px]:items-end min-[1340px]:justify-between">
+      <div className="shell stagger flex flex-col gap-10 pb-10 lg:pb-14 min-[1340px]:flex-row min-[1340px]:items-end min-[1340px]:justify-between">
         <div>
-          <p className="glass mb-10 inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-[13px]"><span className="size-2 rounded-full bg-cyan shadow-[0_0_10px_var(--color-cyan)]" />{data.badge}</p>
+          <p className="glass mb-6 inline-flex items-center gap-2.5 rounded-full px-4 py-2 text-[13px]"><span className="size-2 rounded-full bg-cyan shadow-[0_0_10px_var(--color-cyan)]" />{data.badge}</p>
           <h1 className="h-hero"><Words text={first} delay={0.15} /><br /><span className="sm:whitespace-nowrap"><Words text={second} delay={0.35} /></span></h1>
-          <p className="mt-8 text-lg text-white/75 lg:text-xl">{data.description}</p>
+          <p className="mt-5 text-lg text-white/75 lg:text-xl">{data.description}</p>
         </div>
         <div className="w-full max-w-[300px] shrink-0">
         <div className="glass float rounded-3xl p-6">

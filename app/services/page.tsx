@@ -12,7 +12,7 @@ export default function ServicesPage() {
   return (
     <>
       <PageBanner data={pages.services.banner} />
-      <ServicesGridSection services={collections.services} tile={sections.responseTile} />
+      <ServicesGridSection services={collections.services} />
       <PlatformSection data={sections.platform} />
       <FaqSection data={sections.faq} faqs={collections.faqs} />
       <CtaBanner data={sections.cta} />

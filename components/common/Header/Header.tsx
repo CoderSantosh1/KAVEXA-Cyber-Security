@@ -17,9 +17,9 @@ const Chevron = ({ open }: { open: boolean }) => (
   <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" strokeWidth={1.6} strokeLinecap="round" strokeLinejoin="round" aria-hidden className={`size-3 transition-transform ${open ? "rotate-180" : ""}`}><path d="m2.5 4.5 3.5 3.5 3.5-3.5" /></svg>
 );
 
-function Item({ link, onClick }: { link: MenuLink; onClick: () => void }) {
+function Item({ link, onClick, current }: { link: MenuLink; onClick: () => void; current: boolean }) {
   return (
-    <Link href={link.url} onClick={onClick} className="flex gap-3 rounded-2xl p-2 transition hover:bg-white/6">
+    <Link href={link.url} onClick={onClick} aria-current={current ? "page" : undefined} className={`flex gap-3 rounded-2xl p-2 transition hover:bg-white/6 ${current ? "bg-white/10 ring-1 ring-white/15" : ""}`}>
       <NavIcon name={link.icon} />
       <span className="min-w-0">
         <span className="block text-[15px] leading-5 font-semibold text-white">{link.label}</span>
@@ -33,6 +33,7 @@ export default function Header({ data }: { data: HeaderData }) {
   const path = usePathname();
   const [open, setOpen] = useState(false); // mobile menu
   const [menu, setMenu] = useState<string | null>(null); // desktop dropdown
+  const [hash, setHash] = useState("");
   const bar = useRef<HTMLElement>(null);
   const timer = useRef<ReturnType<typeof setTimeout>>(undefined);
 
@@ -52,6 +53,19 @@ export default function Header({ data }: { data: HeaderData }) {
     return () => { document.removeEventListener("pointerdown", outside); document.removeEventListener("keydown", escape); };
   }, [menu]);
 
+  useEffect(() => {
+    const sync = () => setHash(window.location.hash);
+    sync();
+    window.addEventListener("hashchange", sync);
+    return () => window.removeEventListener("hashchange", sync);
+  }, [path]);
+
+  // A menu link is current when its page matches and its #section (if any) is the one in the address bar.
+  const current = (href: string) => {
+    const [base, h = ""] = href.split("#");
+    const onPage = base === "/" ? path === "/" : path === base || path.startsWith(`${base}/`);
+    return onPage && (h ? `#${h}` === hash : !hash || !path.startsWith(base) || path !== base);
+  };
   const matches = (href: string) => {
     const base = href.split("#")[0];
     return base === "/" ? path === "/" : path === base || path.startsWith(`${base}/`);
@@ -69,7 +83,7 @@ export default function Header({ data }: { data: HeaderData }) {
 
         {/* The blur sits on ::before so the dropdowns inside can blur the page themselves. */}
         <nav ref={bar} aria-label="Main" className="relative isolate hidden rounded-full border border-white/14 bg-white/6 p-1.5 before:absolute before:inset-0 before:-z-10 before:rounded-full before:backdrop-blur-[20px] min-[1200px]:block">
-          <ul className="flex">
+          <ul className="flex gap-1">
             {data.navigation.map((item) => {
               const isOpen = menu === item.label;
               const tone = active(item) || isOpen ? "bg-white/14 text-white" : "text-white/75 hover:text-white";
@@ -98,7 +112,7 @@ export default function Header({ data }: { data: HeaderData }) {
                         {item.columns.map((col) => (
                           <div key={col.heading}>
                             <p className="mb-3 px-2 text-xs font-semibold tracking-widest text-white/45 uppercase">{col.heading}</p>
-                            <ul className="space-y-1">{col.items.map((l) => <li key={l.url}><Item link={l} onClick={close} /></li>)}</ul>
+                            <ul className="space-y-1">{col.items.map((l) => <li key={l.url}><Item link={l} onClick={close} current={current(l.url)} /></li>)}</ul>
                           </div>
                         ))}
                         <div className="relative isolate flex min-h-72 flex-col justify-end overflow-hidden rounded-2xl p-5">
@@ -109,7 +123,7 @@ export default function Header({ data }: { data: HeaderData }) {
                         </div>
                       </div>
                     ) : (
-                      <ul className={`${panel} grid gap-1 ${(item.dropdown?.length ?? 0) > 5 ? "grid-cols-2" : ""}`}>{item.dropdown?.map((l) => <li key={l.url}><Item link={l} onClick={close} /></li>)}</ul>
+                      <ul className={`${panel} grid gap-1 ${(item.dropdown?.length ?? 0) > 5 ? "grid-cols-2" : ""}`}>{item.dropdown?.map((l) => <li key={l.url}><Item link={l} onClick={close} current={current(l.url)} /></li>)}</ul>
                     )}
                   </div>
                 </li>
@@ -144,7 +158,7 @@ export default function Header({ data }: { data: HeaderData }) {
                     {(item.columns ?? [{ heading: "", items: linksOf(item) }]).map((col) => (
                       <div key={col.heading} className="mb-2 last:mb-0">
                         {col.heading && <p className="px-2 py-2 text-xs font-semibold tracking-widest text-white/45 uppercase">{col.heading}</p>}
-                        <ul className="grid gap-1 sm:grid-cols-2">{col.items.map((l) => <li key={l.url}><Item link={l} onClick={close} /></li>)}</ul>
+                        <ul className="grid gap-1 sm:grid-cols-2">{col.items.map((l) => <li key={l.url}><Item link={l} onClick={close} current={current(l.url)} /></li>)}</ul>
                       </div>
                     ))}
                   </div>

@@ -413,10 +413,6 @@
         ],
         "stats": [
           {
-            "value": "12 min",
-            "label": "Average response time"
-          },
-          {
             "value": "22M+",
             "label": "Attacks stopped"
           },
@@ -610,10 +606,6 @@
           {
             "value": "24/7",
             "label": "Analyst coverage"
-          },
-          {
-            "value": "12 min",
-            "label": "Average response time"
           },
           {
             "value": "48 h",
@@ -1144,17 +1136,13 @@
       "image": "/images/home/why-corridor.jpg",
       "imageAlt": "Server corridor",
       "status": "Analysts online now: 64",
-      "highlight": {
-        "value": "15 min",
-        "label": "average time to respond to a live threat"
-      },
       "reasons": [
         {
           "title": "24/7 human SOC",
           "description": "Real analysts watch every alert, every hour of every day."
         },
         {
-          "title": "15 minute response",
+          "title": "Rapid response",
           "description": "We start containing a live attack within minutes, not days."
         },
         {
@@ -1255,10 +1243,6 @@
       },
       "cardTitle": "Still have a question?",
       "cardText": "Talk to a security expert today."
-    },
-    "responseTile": {
-      "value": "12 min",
-      "label": "Average response time"
     },
     "leadForm": {
       "fields": {
@@ -1809,11 +1793,11 @@
       "info": [
         {
           "label": "Email",
-          "value": "hello@kavexa.example"
+          "value": "info@xyz.com"
         },
         {
           "label": "Security Operations",
-          "value": "Bengaluru, India"
+          "value": " 2436 Main Street, USA"
         },
         {
           "label": "Hours",
