@@ -1,0 +1,2350 @@
+{
+  "common": {
+    "metadata": {
+      "title": "Kavexa | Cyber defense that never sleeps",
+      "titleTemplate": "%s | Kavexa",
+      "description": "24/7 monitoring, instant response, zero guesswork. Kavexa protects your business day and night."
+    },
+    "contactEmail": "hello@kavexa.example",
+    "header": {
+      "brand": "KAVEXA",
+      "ctaText": "Free Audit",
+      "ctaUrl": "/audit",
+      "navigation": [
+        {
+          "label": "Home",
+          "url": "/"
+        },
+        {
+          "label": "About",
+          "dropdown": [
+            {
+              "label": "About Us",
+              "description": "Our story and mission",
+              "url": "/about",
+              "icon": "info"
+            },
+            {
+              "label": "Our Team",
+              "description": "Leaders and experts",
+              "url": "/team",
+              "icon": "users"
+            },
+            {
+              "label": "Careers",
+              "description": "Open roles",
+              "url": "/careers",
+              "icon": "briefcase"
+            },
+            {
+              "label": "Certifications",
+              "description": "ISO 27001, SOC 2, CREST",
+              "url": "/certifications",
+              "icon": "award"
+            },
+            {
+              "label": "Why Choose Us",
+              "description": "What makes us different",
+              "url": "/why-choose-us",
+              "icon": "shield"
+            },
+            {
+              "label": "Mission & Vision",
+              "description": "Where we are heading",
+              "url": "/mission-vision",
+              "icon": "eye"
+            },
+            {
+              "label": "Awards",
+              "description": "Recognition we received",
+              "url": "/awards",
+              "icon": "star"
+            },
+            {
+              "label": "Partners",
+              "description": "Who we work with",
+              "url": "/partners",
+              "icon": "network"
+            }
+          ]
+        },
+        {
+          "label": "Services",
+          "url": "/services",
+          "columns": [
+            {
+              "heading": "Protect",
+              "items": [
+                {
+                  "label": "Managed SOC",
+                  "description": "24/7 monitoring",
+                  "url": "/services/managed-soc",
+                  "icon": "eye"
+                },
+                {
+                  "label": "Threat Detection & Response",
+                  "description": "Find and stop attacks",
+                  "url": "/services/threat-detection",
+                  "icon": "radar"
+                },
+                {
+                  "label": "Endpoint Protection",
+                  "description": "Laptops and phones",
+                  "url": "/services/endpoint-protection",
+                  "icon": "laptop"
+                },
+                {
+                  "label": "Network Security",
+                  "description": "Firewalls and access",
+                  "url": "/services/network-security",
+                  "icon": "network"
+                }
+              ]
+            },
+            {
+              "heading": "Test & Secure",
+              "items": [
+                {
+                  "label": "Penetration Testing",
+                  "description": "We hack you first",
+                  "url": "/services/penetration-testing",
+                  "icon": "bug"
+                },
+                {
+                  "label": "Cloud Security",
+                  "description": "AWS, Azure, GCP",
+                  "url": "/services/cloud-security",
+                  "icon": "cloud"
+                },
+                {
+                  "label": "Identity & Access",
+                  "description": "Zero-trust sign-in",
+                  "url": "/services/identity-access",
+                  "icon": "key"
+                }
+              ]
+            },
+            {
+              "heading": "Comply & Recover",
+              "items": [
+                {
+                  "label": "Compliance & Audit",
+                  "description": "Be audit ready",
+                  "url": "/services/compliance-audit",
+                  "icon": "clipboard"
+                },
+                {
+                  "label": "Incident Response",
+                  "description": "Help during an attack",
+                  "url": "/services/incident-response",
+                  "icon": "siren"
+                },
+                {
+                  "label": "Security Training",
+                  "description": "Teach your team",
+                  "url": "/services/security-training",
+                  "icon": "cap"
+                }
+              ]
+            }
+          ],
+          "feature": {
+            "title": "24/7 Managed SOC",
+            "image": "/images/services/threat.jpg"
+          }
+        },
+        {
+          "label": "Industries",
+          "dropdown": [
+            {
+              "label": "Banking & Finance",
+              "description": "Fraud and compliance",
+              "url": "/industries#fintech",
+              "icon": "bank"
+            },
+            {
+              "label": "Healthcare",
+              "description": "Patient data and uptime",
+              "url": "/industries#healthcare",
+              "icon": "heart"
+            },
+            {
+              "label": "Retail & E-commerce",
+              "description": "Payments and accounts",
+              "url": "/industries#retail",
+              "icon": "bag"
+            },
+            {
+              "label": "Government",
+              "description": "Public services",
+              "url": "/industries#government",
+              "icon": "landmark"
+            }
+          ]
+        },
+        {
+          "label": "Resources",
+          "dropdown": [
+            {
+              "label": "Case Studies",
+              "description": "Real attacks, real results",
+              "url": "/work",
+              "icon": "file"
+            },
+            {
+              "label": "Blog",
+              "description": "Guides and threat news",
+              "url": "/insights",
+              "icon": "pen"
+            },
+            {
+              "label": "Gallery",
+              "description": "Inside our SOC",
+              "url": "/gallery",
+              "icon": "image"
+            },
+            {
+              "label": "Pricing",
+              "description": "Plans and what they include",
+              "url": "/pricing",
+              "icon": "tag"
+            },
+            {
+              "label": "FAQ",
+              "description": "Common questions",
+              "url": "/help",
+              "icon": "help"
+            }
+          ]
+        },
+        {
+          "label": "Contact",
+          "url": "/contact"
+        }
+      ]
+    },
+    "footer": {
+      "brand": "KAVEXA",
+      "tagline": "Cyber defense that never sleeps.",
+      "columns": [
+        {
+          "title": "Services",
+          "links": [
+            {
+              "label": "Threat Detection",
+              "url": "/services/threat-detection"
+            },
+            {
+              "label": "Cloud Security",
+              "url": "/services/cloud-security"
+            },
+            {
+              "label": "Identity & Access",
+              "url": "/services/identity-access"
+            },
+            {
+              "label": "Pen Testing",
+              "url": "/services/penetration-testing"
+            }
+          ]
+        },
+        {
+          "title": "Company",
+          "links": [
+            {
+              "label": "About",
+              "url": "/about"
+            },
+            {
+              "label": "Careers",
+              "url": "/careers"
+            },
+            {
+              "label": "Case Studies",
+              "url": "/work"
+            },
+            {
+              "label": "Contact",
+              "url": "/contact"
+            }
+          ]
+        },
+        {
+          "title": "Why Kavexa",
+          "links": [
+            {
+              "label": "Why Choose Us",
+              "url": "/why-choose-us"
+            },
+            {
+              "label": "Mission & Vision",
+              "url": "/mission-vision"
+            },
+            {
+              "label": "Awards",
+              "url": "/awards"
+            },
+            {
+              "label": "Partners",
+              "url": "/partners"
+            }
+          ]
+        },
+        {
+          "title": "Resources",
+          "links": [
+            {
+              "label": "Insights",
+              "url": "/insights"
+            },
+            {
+              "label": "Pricing",
+              "url": "/pricing"
+            },
+            {
+              "label": "Threat Reports",
+              "url": "/insights#threat-reports"
+            },
+            {
+              "label": "Help Centre",
+              "url": "/help"
+            },
+            {
+              "label": "Status",
+              "url": "/help#status"
+            }
+          ]
+        }
+      ],
+      "social": [
+        {
+          "icon": "linkedin",
+          "url": "https://www.linkedin.com"
+        },
+        {
+          "icon": "instagram",
+          "url": "https://www.instagram.com"
+        },
+        {
+          "icon": "x",
+          "url": "https://x.com"
+        },
+        {
+          "icon": "youtube",
+          "url": "https://www.youtube.com"
+        }
+      ],
+      "copyright": "© 2026 Kavexa. All rights reserved.Powered by",
+      "PoweredBy": {
+        "label": "Lestow",
+        "url": "https://www.lestow.com"
+      },
+      "legalLinks": [
+        {
+          "label": "Privacy",
+          "url": "/privacy"
+        },
+        {
+          "label": "Terms",
+          "url": "/terms"
+        },
+        {
+          "label": "Cookies",
+          "url": "/privacy#cookies"
+        }
+      ]
+    },
+    "notFound": {
+      "code": "404",
+      "title": "Lost signal.",
+      "description": "This page slipped past our radar. It may have moved, or the link is wrong.",
+      "buttonText": "Back home",
+      "buttonUrl": "/",
+      "secondButton": {
+        "label": "Contact us",
+        "url": "/contact"
+      },
+      "linksTitle": "Try one of these",
+      "links": [
+        {
+          "label": "Services",
+          "url": "/services"
+        },
+        {
+          "label": "Pricing",
+          "url": "/pricing"
+        },
+        {
+          "label": "Insights",
+          "url": "/insights"
+        },
+        {
+          "label": "Help Centre",
+          "url": "/help"
+        }
+      ]
+    }
+  },
+  "collections": {
+    "services": [
+      {
+        "slug": "threat-detection",
+        "title": "Threat Detection & Response",
+        "short": "AI-powered, human-verified.",
+        "image": "/images/services/threat.jpg",
+        "intro": "We watch every log, login and packet around the clock. Software flags what looks wrong, and a human analyst confirms it and shuts it down.",
+        "features": [
+          {
+            "title": "Always-on monitoring",
+            "description": "Endpoints, cloud, email and network feed one console that never goes unwatched."
+          },
+          {
+            "title": "Human verification",
+            "description": "An analyst reviews every serious alert, so your team is not woken for noise."
+          },
+          {
+            "title": "Live containment",
+            "description": "We isolate devices, disable accounts and block traffic while the attack is still in progress."
+          },
+          {
+            "title": "Plain-language reports",
+            "description": "Each incident ends with what happened, what we did and what to fix."
+          }
+        ],
+        "stats": [
+          {
+            "value": "12 min",
+            "label": "Average response time"
+          },
+          {
+            "value": "22M+",
+            "label": "Attacks stopped"
+          },
+          {
+            "value": "24/7",
+            "label": "Human analysts"
+          }
+        ]
+      },
+      {
+        "slug": "cloud-security",
+        "title": "Cloud Security",
+        "short": "AWS, Azure, GCP.",
+        "image": "/images/services/cloud.jpg",
+        "intro": "Misconfigured storage and over-broad permissions cause most cloud breaches. We find them, fix them and keep them fixed.",
+        "features": [
+          {
+            "title": "Posture management",
+            "description": "Continuous checks of every account against CIS and vendor benchmarks."
+          },
+          {
+            "title": "Least-privilege access",
+            "description": "We map who can do what and remove the permissions nobody uses."
+          },
+          {
+            "title": "Workload protection",
+            "description": "Containers, functions and virtual machines are scanned and watched at runtime."
+          },
+          {
+            "title": "Backup and recovery",
+            "description": "Immutable backups with restores that are tested, not assumed."
+          }
+        ],
+        "stats": [
+          {
+            "value": "3",
+            "label": "Major clouds covered"
+          },
+          {
+            "value": "99.98%",
+            "label": "Uptime kept"
+          },
+          {
+            "value": "48 h",
+            "label": "To full coverage"
+          }
+        ]
+      },
+      {
+        "slug": "identity-access",
+        "title": "Identity & Access",
+        "short": "Zero-trust by default.",
+        "image": "/images/services/identity.jpg",
+        "intro": "Stolen passwords open more doors than any exploit. We make sure each person reaches only what their job needs, and can prove it is them.",
+        "features": [
+          {
+            "title": "Single sign-on",
+            "description": "One secure login for every tool your team uses."
+          },
+          {
+            "title": "Phishing-resistant MFA",
+            "description": "Passkeys and hardware keys for the accounts that matter most."
+          },
+          {
+            "title": "Joiner and leaver flows",
+            "description": "Access is granted on day one and removed the hour someone leaves."
+          },
+          {
+            "title": "Impossible-travel alerts",
+            "description": "Unusual sign-ins are challenged or blocked automatically."
+          }
+        ],
+        "stats": [
+          {
+            "value": "0",
+            "label": "Trust assumed"
+          },
+          {
+            "value": "100%",
+            "label": "Logins recorded"
+          },
+          {
+            "value": "1",
+            "label": "Place to manage access"
+          }
+        ]
+      },
+      {
+        "slug": "endpoint-protection",
+        "title": "Endpoint Protection",
+        "short": "Every laptop. Every phone.",
+        "image": "/images/services/endpoint.jpg",
+        "intro": "Your people work from offices, homes and airports. Their devices stay protected wherever they are.",
+        "features": [
+          {
+            "title": "Managed EDR",
+            "description": "Behaviour-based detection stops ransomware before files are encrypted."
+          },
+          {
+            "title": "Patch management",
+            "description": "Operating systems and apps are updated on a schedule you approve."
+          },
+          {
+            "title": "Disk encryption",
+            "description": "A lost laptop stays a lost laptop, not a data breach."
+          },
+          {
+            "title": "Remote isolation",
+            "description": "One click takes a compromised device off the network."
+          }
+        ],
+        "stats": [
+          {
+            "value": "15 min",
+            "label": "To contain a live threat"
+          },
+          {
+            "value": "24/7",
+            "label": "Device watch"
+          },
+          {
+            "value": "2",
+            "label": "Platforms: desktop and mobile"
+          }
+        ]
+      },
+      {
+        "slug": "penetration-testing",
+        "title": "Penetration Testing",
+        "short": "We hack you first.",
+        "image": "/images/services/pentest.jpg",
+        "intro": "Our ex-red teamers attack your apps, network and people the way a real intruder would, then show you how to close every gap.",
+        "features": [
+          {
+            "title": "Web and API testing",
+            "description": "Manual testing that goes well past automated scanners."
+          },
+          {
+            "title": "Network testing",
+            "description": "Internal and external attack paths, mapped end to end."
+          },
+          {
+            "title": "Social engineering",
+            "description": "Controlled phishing exercises with follow-up training."
+          },
+          {
+            "title": "Retest included",
+            "description": "We verify your fixes at no extra cost."
+          }
+        ],
+        "stats": [
+          {
+            "value": "CREST",
+            "label": "Certified testers"
+          },
+          {
+            "value": "OSCP",
+            "label": "On every engagement"
+          },
+          {
+            "value": "1",
+            "label": "Free retest"
+          }
+        ]
+      },
+      {
+        "slug": "managed-soc",
+        "title": "Managed SOC",
+        "short": "24/7 watch over your estate.",
+        "image": "/images/gallery/analyst.jpg",
+        "intro": "Our security operations centre becomes yours. Analysts watch your systems day and night, so you do not have to hire a night shift.",
+        "features": [
+          {
+            "title": "Round-the-clock analysts",
+            "description": "People on shift every hour of the year, holidays included."
+          },
+          {
+            "title": "One view of everything",
+            "description": "Logs from cloud, endpoint, identity and network in one place."
+          },
+          {
+            "title": "Tuned alerting",
+            "description": "We cut false alarms every week so real threats stand out."
+          },
+          {
+            "title": "Monthly review",
+            "description": "A clear summary of what we saw and what to improve."
+          }
+        ],
+        "stats": [
+          {
+            "value": "24/7",
+            "label": "Analyst coverage"
+          },
+          {
+            "value": "12 min",
+            "label": "Average response time"
+          },
+          {
+            "value": "48 h",
+            "label": "To go live"
+          }
+        ]
+      },
+      {
+        "slug": "network-security",
+        "title": "Network Security",
+        "short": "Lock down every connection.",
+        "image": "/images/common/stats-servers.jpg",
+        "intro": "Offices, data centres and remote staff all meet on your network. We segment it, watch it and close the paths attackers use to move around.",
+        "features": [
+          {
+            "title": "Managed firewalls",
+            "description": "Rules reviewed, documented and kept up to date."
+          },
+          {
+            "title": "Segmentation",
+            "description": "A breach in one area stays in that area."
+          },
+          {
+            "title": "Secure remote access",
+            "description": "Zero-trust access in place of an open VPN."
+          },
+          {
+            "title": "Traffic monitoring",
+            "description": "Unusual connections and data transfers are flagged."
+          }
+        ],
+        "stats": [
+          {
+            "value": "24/7",
+            "label": "Traffic watch"
+          },
+          {
+            "value": "0",
+            "label": "Open ports left unexplained"
+          },
+          {
+            "value": "1",
+            "label": "Policy across every site"
+          }
+        ]
+      },
+      {
+        "slug": "compliance-audit",
+        "title": "Compliance & Audit",
+        "short": "Be ready before the auditor is.",
+        "image": "/images/home/dashboard.jpg",
+        "intro": "ISO 27001, SOC 2, PCI DSS, HIPAA and India's DPDP Act ask for proof. We find the gaps, help you fix them and keep the evidence in order.",
+        "features": [
+          {
+            "title": "Gap assessment",
+            "description": "Where you stand against the standard you need."
+          },
+          {
+            "title": "Policies and controls",
+            "description": "Practical documents your team can actually follow."
+          },
+          {
+            "title": "Evidence collection",
+            "description": "Records gathered as you work, not the week before."
+          },
+          {
+            "title": "Audit support",
+            "description": "We sit with you while the auditor asks questions."
+          }
+        ],
+        "stats": [
+          {
+            "value": "5",
+            "label": "Frameworks supported"
+          },
+          {
+            "value": "1",
+            "label": "Evidence library"
+          },
+          {
+            "value": "90 days",
+            "label": "Typical readiness plan"
+          }
+        ]
+      },
+      {
+        "slug": "incident-response",
+        "title": "Incident Response",
+        "short": "When minutes matter.",
+        "image": "/images/home/why-corridor.jpg",
+        "intro": "If you are under attack or think you have been, we contain it, work out what happened and get you running again.",
+        "features": [
+          {
+            "title": "Containment first",
+            "description": "Infected devices and accounts are isolated."
+          },
+          {
+            "title": "Forensic investigation",
+            "description": "How they got in, what they touched and what left."
+          },
+          {
+            "title": "Recovery",
+            "description": "Clean systems restored in the order your business needs."
+          },
+          {
+            "title": "Reporting",
+            "description": "Help with notifying customers, insurers and regulators."
+          }
+        ],
+        "stats": [
+          {
+            "value": "24/7",
+            "label": "Response line"
+          },
+          {
+            "value": "1",
+            "label": "Lead responder per incident"
+          },
+          {
+            "value": "5",
+            "label": "Days to a written report"
+          }
+        ]
+      },
+      {
+        "slug": "security-training",
+        "title": "Security Training",
+        "short": "Make your team the first defence.",
+        "image": "/images/gallery/meeting.jpg",
+        "intro": "Most attacks start with a person being tricked. Short, regular training and realistic practice make that far harder.",
+        "features": [
+          {
+            "title": "Short lessons",
+            "description": "Ten minutes a month, in plain language."
+          },
+          {
+            "title": "Phishing simulations",
+            "description": "Safe test emails that show where help is needed."
+          },
+          {
+            "title": "Role-based courses",
+            "description": "Extra depth for finance, developers and leaders."
+          },
+          {
+            "title": "Progress reports",
+            "description": "See who has finished and how results change."
+          }
+        ],
+        "stats": [
+          {
+            "value": "10 min",
+            "label": "Per monthly lesson"
+          },
+          {
+            "value": "12",
+            "label": "Simulations a year"
+          },
+          {
+            "value": "100%",
+            "label": "Online"
+          }
+        ]
+      }
+    ],
+    "industries": [
+      {
+        "slug": "retail",
+        "name": "Retail",
+        "heading": "Retail & E-commerce",
+        "clients": "120+ clients",
+        "image": "/images/industries/retail.jpg",
+        "intro": "Card data, loyalty accounts and busy sale days make retailers a favourite target. We keep checkouts open and customer data private.",
+        "risks": [
+          "Payment skimming and card theft",
+          "Account takeover on loyalty programmes",
+          "Ransomware during peak season",
+          "Phishing aimed at store staff"
+        ],
+        "showOnHome": true
+      },
+      {
+        "slug": "fintech",
+        "name": "Fintech",
+        "heading": "Banking & Finance",
+        "clients": "340+ clients",
+        "image": "/images/industries/fintech.jpg",
+        "intro": "Regulators expect proof and customers expect their money to be safe. We give you both.",
+        "risks": [
+          "API abuse and transaction fraud",
+          "Credential stuffing",
+          "Cloud misconfiguration",
+          "RBI, PCI DSS and DPDP audit gaps"
+        ],
+        "showOnHome": true
+      },
+      {
+        "slug": "healthcare",
+        "name": "Healthcare",
+        "heading": "Healthcare",
+        "clients": "90+ clients",
+        "image": "/images/industries/healthcare.jpg",
+        "intro": "Downtime in a hospital is a patient safety issue. We protect records and keep critical systems running.",
+        "risks": [
+          "Ransomware on clinical systems",
+          "Exposed patient records",
+          "Unpatched medical devices",
+          "Shared and weak passwords"
+        ],
+        "showOnHome": true
+      },
+      {
+        "slug": "logistics",
+        "name": "Logistics",
+        "heading": "Logistics",
+        "clients": "150+ clients",
+        "image": "/images/industries/logistics.jpg",
+        "intro": "Ports, fleets and warehouses run on connected systems. We stop attackers from stopping your cargo.",
+        "risks": [
+          "Disruption of tracking and dispatch",
+          "Invoice and payment fraud",
+          "Insecure partner integrations",
+          "Exposed operational technology"
+        ],
+        "showOnHome": true
+      },
+      {
+        "slug": "government",
+        "name": "Government",
+        "heading": "Government",
+        "clients": "Public sector",
+        "image": "/images/gallery/analyst.jpg",
+        "intro": "Citizen data and public services cannot go offline. We help departments defend both and meet their audit duties.",
+        "risks": [
+          "Targeted phishing of officials",
+          "Website defacement and denial of service",
+          "Leaks of citizen records",
+          "Ageing, unpatched systems"
+        ],
+        "showOnHome": false
+      }
+    ],
+    "caseStudies": [
+      {
+        "slug": "banking-ransomware",
+        "tag": "Banking",
+        "title": "Stopped a ransomware attack in 11 minutes",
+        "sub": "2.4M customer records kept safe",
+        "image": "/images/industries/retail.jpg",
+        "challenge": "A contractor's stolen password was used at 2:40 AM to push ransomware toward the core banking servers.",
+        "action": "Our SOC saw the unusual login, confirmed the encryption attempt, isolated the two affected hosts and revoked the account.",
+        "results": [
+          {
+            "value": "11 min",
+            "label": "From alert to containment"
+          },
+          {
+            "value": "2.4M",
+            "label": "Records kept safe"
+          },
+          {
+            "value": "0",
+            "label": "Rupees paid to attackers"
+          }
+        ]
+      },
+      {
+        "slug": "hospital-zero-downtime",
+        "tag": "Healthcare",
+        "title": "Zero downtime for 40 hospitals",
+        "sub": "Protected without pausing care",
+        "image": "/images/industries/fintech.jpg",
+        "challenge": "A hospital group needed to secure 40 sites with ageing systems, without interrupting clinical work.",
+        "action": "We rolled out monitoring site by site, segmented medical devices and tested recovery every month.",
+        "results": [
+          {
+            "value": "40",
+            "label": "Hospitals covered"
+          },
+          {
+            "value": "0 h",
+            "label": "Unplanned downtime"
+          },
+          {
+            "value": "100%",
+            "label": "Backups restore-tested"
+          }
+        ]
+      },
+      {
+        "slug": "retail-phishing",
+        "tag": "Retail",
+        "title": "92% fewer phishing clicks",
+        "sub": "Staff became the first line of defense",
+        "image": "/images/industries/healthcare.jpg",
+        "challenge": "Store staff were clicking fake supplier invoices, and two accounts had already been taken over.",
+        "action": "We added email filtering, passkeys for finance users and short monthly practice exercises.",
+        "results": [
+          {
+            "value": "92%",
+            "label": "Fewer phishing clicks"
+          },
+          {
+            "value": "0",
+            "label": "Account takeovers since"
+          },
+          {
+            "value": "6 wk",
+            "label": "To full rollout"
+          }
+        ]
+      }
+    ],
+    "posts": [
+      {
+        "slug": "phishing-tricks-indian-smes",
+        "tag": "Threat Report",
+        "title": "5 phishing tricks hitting Indian SMEs",
+        "excerpt": "Fake GST notices, courier messages and boss-in-a-hurry emails: what they look like and how to stop them.",
+        "image": "/images/insights/phishing.jpg",
+        "date": "8 December 2026",
+        "read": "5 min read",
+        "body": [
+          {
+            "heading": "Fake GST and tax notices",
+            "text": "The email quotes a penalty and a deadline, and the attachment or link asks for portal credentials. Open the government portal yourself instead of following the link."
+          },
+          {
+            "heading": "Courier and customs messages",
+            "text": "A small fee is requested to release a parcel. The payment page captures card details."
+          },
+          {
+            "heading": "The boss in a hurry",
+            "text": "A message that looks like it is from a director asks finance to pay a new account today. Confirm every new account by phone on a number you already have."
+          },
+          {
+            "heading": "QR code swaps",
+            "text": "Printed or emailed QR codes redirect to look-alike login pages. Treat a QR code like any unknown link."
+          },
+          {
+            "heading": "Shared document invites",
+            "text": "An invite asks you to sign in again. Check the address bar before typing a password, and use passkeys where you can."
+          }
+        ],
+        "time": "10:30 AM IST"
+      },
+      {
+        "slug": "secure-your-cloud-in-a-day",
+        "tag": "Cloud",
+        "title": "Secure your cloud in a day",
+        "excerpt": "Six checks that close the most common gaps in AWS, Azure and GCP.",
+        "image": "/images/services/cloud.jpg",
+        "date": "27 November 2026",
+        "read": "4 min read",
+        "body": [
+          {
+            "heading": "Turn on MFA for every admin",
+            "text": "Start with root and owner accounts, then everyone with console access."
+          },
+          {
+            "heading": "Close public storage",
+            "text": "List every bucket and container, and make private anything that does not need to be public."
+          },
+          {
+            "heading": "Remove unused keys",
+            "text": "Delete access keys that have not been used in 90 days."
+          },
+          {
+            "heading": "Switch on audit logs",
+            "text": "Send them to a separate account that administrators cannot edit."
+          },
+          {
+            "heading": "Test one restore",
+            "text": "A backup you have never restored is a hope, not a plan."
+          }
+        ],
+        "time": "4:00 PM IST"
+      },
+      {
+        "slug": "dpdp-act-plain-words",
+        "tag": "Compliance",
+        "title": "DPDP Act in plain words",
+        "excerpt": "What India's data protection law asks of a growing business.",
+        "image": "/images/industries/healthcare.jpg",
+        "date": "12 November 2026",
+        "read": "6 min read",
+        "body": [
+          {
+            "heading": "Who it covers",
+            "text": "Organisations that process digital personal data of people in India."
+          },
+          {
+            "heading": "Consent and notice",
+            "text": "Tell people what you collect and why, and make withdrawing consent as easy as giving it."
+          },
+          {
+            "heading": "Reasonable security",
+            "text": "You are expected to protect personal data with appropriate technical and organisational safeguards."
+          },
+          {
+            "heading": "Breach reporting",
+            "text": "Personal data breaches must be reported to the Data Protection Board and affected people."
+          },
+          {
+            "heading": "Where to start",
+            "text": "Map the personal data you hold, delete what you no longer need and name an owner. This article is general information, not legal advice."
+          }
+        ],
+        "time": "11:15 AM IST"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How fast can you start protecting us?",
+        "answer": "Most teams are fully monitored within 48 hours. We connect to your tools, set alerts and run a first scan on day one."
+      },
+      {
+        "question": "Do you replace our IT team?",
+        "answer": "No. We work alongside your IT team. They keep the business running, and we watch for and respond to attacks."
+      },
+      {
+        "question": "What happens during a live attack?",
+        "answer": "An analyst contains the threat first, then calls your named contact with what we see and what we are doing."
+      },
+      {
+        "question": "Which compliance standards do you cover?",
+        "answer": "We support ISO 27001, SOC 2, PCI DSS, HIPAA and India's DPDP Act."
+      },
+      {
+        "question": "Is there a long-term contract?",
+        "answer": "No. Plans run month to month. Stay because it works."
+      },
+      {
+        "question": "Can you work with our existing tools?",
+        "answer": "Yes. We connect to the common cloud, identity, endpoint and email platforms you already use."
+      }
+    ]
+  },
+  "sections": {
+    "cta": {
+      "titleLines": [
+        "Is your business",
+        "safe right now?"
+      ],
+      "description": "Find out in 30 minutes. Free.",
+      "image": "/images/common/cta-map.jpg",
+      "primaryButton": {
+        "label": "Book Free Audit",
+        "url": "/audit"
+      },
+      "secondaryButton": {
+        "label": "Talk to an Expert",
+        "url": "/contact"
+      }
+    },
+    "marquee": {
+      "label": "Threats we stop",
+      "items": [
+        "Ransomware",
+        "Phishing",
+        "DDoS",
+        "Zero-Day",
+        "Insider Threats",
+        "Data Leaks",
+        "Malware"
+      ]
+    },
+    "about": {
+      "eyebrow": "About Us",
+      "title": "We stop attacks before they make headlines.",
+      "description": "Kavexa is a team of analysts, engineers and ex-red teamers who watch your systems day and night, so you can run your business without the worry.",
+      "image": "/images/about/analyst.jpg",
+      "imageAlt": "Analyst watching a global threat map",
+      "secondImage": "/images/industries/retail.jpg",
+      "secondImageAlt": "Laptop under attack, locked down",
+      "badge": {
+        "value": "12+",
+        "label": "years stopping attacks"
+      },
+      "facts": [
+        {
+          "value": "2014",
+          "label": "Founded"
+        },
+        {
+          "value": "240+",
+          "label": "Security experts"
+        },
+        {
+          "value": "38",
+          "label": "Countries served"
+        },
+        {
+          "value": "99.9%",
+          "label": "Threats blocked"
+        }
+      ],
+      "button": {
+        "label": "More About Us",
+        "url": "/about"
+      }
+    },
+    "stats": {
+      "title": "Numbers that let you sleep.",
+      "image": "/images/common/stats-servers.jpg",
+      "items": [
+        {
+          "value": "1,900+",
+          "label": "Companies protected"
+        },
+        {
+          "value": "22M+",
+          "label": "Attacks stopped"
+        },
+        {
+          "value": "99.98%",
+          "label": "Uptime kept"
+        },
+        {
+          "value": "24/7",
+          "label": "Human analysts"
+        }
+      ]
+    },
+    "whyUs": {
+      "eyebrow": "Why Choose Us",
+      "title": "Why 1,900+ teams trust us.",
+      "description": "Real people watching your systems, fast answers and no surprises on the bill.",
+      "image": "/images/home/why-corridor.jpg",
+      "imageAlt": "Server corridor",
+      "status": "Analysts online now: 64",
+      "highlight": {
+        "value": "15 min",
+        "label": "average time to respond to a live threat"
+      },
+      "reasons": [
+        {
+          "title": "24/7 human SOC",
+          "description": "Real analysts watch every alert, every hour of every day."
+        },
+        {
+          "title": "15 minute response",
+          "description": "We start containing a live attack within minutes, not days."
+        },
+        {
+          "title": "Certified experts",
+          "description": "CISSP, OSCP and CREST certified people on every account."
+        },
+        {
+          "title": "No lock-in contracts",
+          "description": "Month to month plans. Stay because it works."
+        }
+      ]
+    },
+    "platform": {
+      "eyebrow": "The Kavexa platform",
+      "titleLines": [
+        "See every threat.",
+        "In one screen."
+      ],
+      "image": "/images/home/dashboard.jpg",
+      "imageAlt": "Kavexa dashboard with a global attack map, alerts and security score",
+      "alerts": [
+        {
+          "title": "Phishing blocked",
+          "description": "2 sec ago"
+        },
+        {
+          "title": "Login from new device",
+          "description": "Verified"
+        }
+      ]
+    },
+    "gallery": {
+      "eyebrow": "Gallery",
+      "titleLines": [
+        "Real people.",
+        "Watching 24/7."
+      ],
+      "button": {
+        "label": "Meet the Team",
+        "url": "/team"
+      },
+      "main": {
+        "image": "/images/gallery/analyst.jpg",
+        "alt": "Analyst at the Bengaluru security operations centre"
+      },
+      "wide": {
+        "image": "/images/gallery/meeting.jpg",
+        "alt": "Team briefing at night"
+      },
+      "small": {
+        "image": "/images/gallery/keyboard.jpg",
+        "alt": "Hands on a keyboard"
+      },
+      "location": "Bengaluru SOC",
+      "stat": {
+        "value": "85+",
+        "label": "Certified analysts on shift"
+      }
+    },
+    "testimonials": {
+      "eyebrow": "4.9 / 5 from 640+ reviews",
+      "titleLines": [
+        "Loved by",
+        "the people we protect."
+      ],
+      "items": [
+        {
+          "quote": "“Three real attacks stopped in month one.”",
+          "name": "Ananya Rao",
+          "role": "CTO, Northwind Retail",
+          "image": "/images/testimonials/ananya.jpg"
+        },
+        {
+          "quote": "“Our audit passed first time. Finally.”",
+          "name": "Vikram Shah",
+          "role": "CFO, Lumora Finance",
+          "image": "/images/testimonials/vikram.jpg"
+        },
+        {
+          "quote": "“They answer at 3 AM. Every time.”",
+          "name": "Meera Iyer",
+          "role": "COO, Helixa Health",
+          "image": "/images/testimonials/meera.jpg"
+        }
+      ]
+    },
+    "faq": {
+      "eyebrow": "FAQ",
+      "titleLines": [
+        "Questions,",
+        "answered."
+      ],
+      "description": "The things people ask us most before they sign up.",
+      "image": "/images/gallery/meeting.jpg",
+      "button": {
+        "label": "Talk to an Expert",
+        "url": "/contact"
+      },
+      "cardTitle": "Still have a question?",
+      "cardText": "Talk to a security expert today."
+    },
+    "responseTile": {
+      "value": "12 min",
+      "label": "Average response time"
+    },
+    "leadForm": {
+      "fields": {
+        "name": {
+          "label": "Full name",
+          "placeholder": "Your name"
+        },
+        "email": {
+          "label": "Work email",
+          "placeholder": "you@company.com"
+        },
+        "company": {
+          "label": "Company",
+          "placeholder": "Company name"
+        },
+        "size": {
+          "label": "Team size",
+          "options": [
+            "1 to 50",
+            "51 to 200",
+            "201 to 1,000",
+            "More than 1,000"
+          ]
+        },
+        "message": {
+          "label": "How can we help?",
+          "placeholder": "Tell us what worries you"
+        }
+      },
+      "success": "Your email app should now be open with the message ready to send."
+    }
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "badge": "Live SOC · Protecting 1,900+ companies",
+        "titleLines": [
+          "Cyber defense",
+          "that never sleeps."
+        ],
+        "description": "24/7 monitoring, instant response, zero guesswork.",
+        "image": "/images/home/hero.jpg",
+        "imageAlt": "Analyst facing a wall of live security maps",
+        "counter": {
+          "label": "Threats blocked today",
+          "value": "48,219",
+          "bars": [
+            26,
+            40,
+            30,
+            54,
+            38,
+            62,
+            46,
+            70,
+            52,
+            82,
+            60,
+            76
+          ]
+        }
+      },
+      "services": {
+        "eyebrow": "Our Services",
+        "title": "Every layer. One team.",
+        "button": {
+          "label": "All Services",
+          "url": "/services"
+        }
+      },
+      "industries": {
+        "eyebrow": "Industries",
+        "title": "Built for your world."
+      },
+      "work": {
+        "eyebrow": "Our Work",
+        "title": "Real attacks. Real results.",
+        "button": {
+          "label": "All Case Studies",
+          "url": "/work"
+        }
+      },
+      "insights": {
+        "eyebrow": "Insights",
+        "title": "Stay one step ahead.",
+        "button": {
+          "label": "All Articles",
+          "url": "/insights"
+        }
+      }
+    },
+    "about": {
+      "metadata": {
+        "title": "About",
+        "description": "Analysts, engineers and ex-red teamers who watch your systems day and night."
+      },
+      "banner": {
+        "eyebrow": "About Us",
+        "title": "The people behind your defense.",
+        "intro": "Since 2014 we have helped teams run their business without worrying about who is trying to break in.",
+        "image": "/images/gallery/meeting.jpg",
+        "breadcrumbs": [
+          {
+            "label": "About"
+          }
+        ]
+      },
+      "values": {
+        "eyebrow": "Our Values",
+        "title": "How we work.",
+        "items": [
+          {
+            "title": "Humans decide",
+            "description": "Software finds signals. People make the calls that matter."
+          },
+          {
+            "title": "Plain language",
+            "description": "You get clear answers, not a wall of jargon."
+          },
+          {
+            "title": "Earn it monthly",
+            "description": "No lock-in. We keep your business by doing good work."
+          },
+          {
+            "title": "Attack to defend",
+            "description": "Our red teamers keep our defenders honest."
+          }
+        ]
+      }
+    },
+    "team": {
+      "metadata": {
+        "title": "Our Team",
+        "description": "Certified analysts, engineers and testers on shift around the clock."
+      },
+      "banner": {
+        "eyebrow": "Our Team",
+        "title": "Real people. Watching 24/7.",
+        "intro": "More than 85 certified analysts are on shift across our security operations.",
+        "image": "/images/gallery/analyst.jpg",
+        "breadcrumbs": [
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Team"
+          }
+        ]
+      },
+      "teams": {
+        "eyebrow": "Teams",
+        "title": "Who is on your account.",
+        "items": [
+          {
+            "code": "SOC",
+            "name": "Security Operations",
+            "description": "Watches alerts and contains attacks, day and night."
+          },
+          {
+            "code": "IR",
+            "name": "Incident Response",
+            "description": "Leads the recovery when something serious happens."
+          },
+          {
+            "code": "RT",
+            "name": "Red Team",
+            "description": "Attacks your systems with permission, before others do."
+          },
+          {
+            "code": "CL",
+            "name": "Cloud Engineering",
+            "description": "Hardens AWS, Azure and GCP accounts."
+          },
+          {
+            "code": "ID",
+            "name": "Identity Engineering",
+            "description": "Designs single sign-on and zero-trust access."
+          },
+          {
+            "code": "GRC",
+            "name": "Compliance",
+            "description": "Gets you through audits without the panic."
+          }
+        ]
+      },
+      "members": {
+        "eyebrow": "Leadership",
+        "title": "The people in charge.",
+        "items": [
+          {
+            "slug": "arjun-rao",
+            "name": "Arjun Rao",
+            "role": "Chief Executive Officer",
+            "experience": "18 years",
+            "bio": "Arjun started Kavexa after years of running incident response for banks. They still join the on-call rota.",
+            "focus": [
+              "Strategy",
+              "Incident response",
+              "Client trust"
+            ],
+            "image": "/images/team/arjun-rao.jpg",
+            "linkedin": "https://www.linkedin.com"
+          },
+          {
+            "slug": "neha-kapoor",
+            "name": "Neha Kapoor",
+            "role": "Chief Technology Officer",
+            "experience": "15 years",
+            "bio": "Neha leads the platform that turns millions of events into a short list an analyst can act on.",
+            "focus": [
+              "Detection engineering",
+              "Cloud security",
+              "Automation"
+            ],
+            "image": "/images/team/neha-kapoor.jpg",
+            "linkedin": "https://www.linkedin.com"
+          },
+          {
+            "slug": "imran-shaikh",
+            "name": "Imran Shaikh",
+            "role": "Head of Security Operations",
+            "experience": "14 years",
+            "bio": "Imran runs the operations floor and makes sure every shift has the right people on it.",
+            "focus": [
+              "SOC leadership",
+              "Threat hunting",
+              "Playbooks"
+            ],
+            "image": "/images/team/imran-shaikh.jpg",
+            "linkedin": "https://www.linkedin.com"
+          },
+          {
+            "slug": "divya-menon",
+            "name": "Divya Menon",
+            "role": "Red Team Lead",
+            "experience": "11 years",
+            "bio": "Divya's team attacks client systems with permission, then helps fix what they find.",
+            "focus": [
+              "Penetration testing",
+              "Social engineering",
+              "Reporting"
+            ],
+            "image": "/images/team/divya-menon.jpg",
+            "linkedin": "https://www.linkedin.com"
+          },
+          {
+            "slug": "karan-bose",
+            "name": "Karan Bose",
+            "role": "Compliance Lead",
+            "experience": "12 years",
+            "bio": "Karan turns rules such as ISO 27001 and the DPDP Act into plain tasks a team can finish.",
+            "focus": [
+              "ISO 27001",
+              "SOC 2",
+              "Data protection"
+            ],
+            "image": "/images/team/karan-bose.jpg",
+            "linkedin": "https://www.linkedin.com"
+          },
+          {
+            "slug": "sana-thomas",
+            "name": "Sana Thomas",
+            "role": "Customer Success Lead",
+            "experience": "9 years",
+            "bio": "Sana is the person clients call when they want a straight answer about their security.",
+            "focus": [
+              "Onboarding",
+              "Monthly reviews",
+              "Training"
+            ],
+            "image": "/images/team/sana-thomas.jpg",
+            "linkedin": "https://www.linkedin.com"
+          }
+        ]
+      }
+    },
+    "careers": {
+      "metadata": {
+        "title": "Careers",
+        "description": "Open roles in security operations, red teaming and cloud security."
+      },
+      "banner": {
+        "eyebrow": "Careers",
+        "title": "Protect people for a living.",
+        "intro": "Join analysts and engineers who like hard problems and calm teams.",
+        "image": "/images/gallery/keyboard.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Careers"
+          }
+        ]
+      },
+      "benefits": {
+        "eyebrow": "Why join",
+        "title": "What you get.",
+        "items": [
+          {
+            "title": "Paid certifications",
+            "description": "OSCP, CISSP and CREST exam fees and study time."
+          },
+          {
+            "title": "Sane shifts",
+            "description": "Fixed rotations, planned well ahead."
+          },
+          {
+            "title": "Lab time",
+            "description": "A day each month to research and break things safely."
+          },
+          {
+            "title": "Health cover",
+            "description": "For you and your family."
+          }
+        ]
+      },
+      "roles": {
+        "eyebrow": "Open roles",
+        "title": "Find your place.",
+        "subjectPrefix": "Application",
+        "items": [
+          {
+            "title": "SOC Analyst (L2)",
+            "details": "Bengaluru · Shift based · Full time"
+          },
+          {
+            "title": "Incident Responder",
+            "details": "Bengaluru · Hybrid · Full time"
+          },
+          {
+            "title": "Penetration Tester",
+            "details": "Remote in India · Full time"
+          },
+          {
+            "title": "Cloud Security Engineer",
+            "details": "Bengaluru · Hybrid · Full time"
+          },
+          {
+            "title": "Customer Success Lead",
+            "details": "Mumbai · Hybrid · Full time"
+          }
+        ]
+      }
+    },
+    "certifications": {
+      "metadata": {
+        "title": "Certifications",
+        "description": "The standards we work to: ISO 27001, SOC 2 and CREST."
+      },
+      "banner": {
+        "eyebrow": "Certifications",
+        "title": "Trust, with proof.",
+        "intro": "The standards our work is measured against.",
+        "image": "/images/common/stats-servers.jpg",
+        "breadcrumbs": [
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Certifications"
+          }
+        ]
+      },
+      "badges": {
+        "eyebrow": "Badges",
+        "title": "Standards we work to.",
+        "items": [
+          {
+            "name": "ISO 27001",
+            "scope": "Information security management",
+            "description": "An international standard for how an organisation protects the information it holds."
+          },
+          {
+            "name": "SOC 2",
+            "scope": "Trust services criteria",
+            "description": "An independent report on controls for security, availability and confidentiality."
+          },
+          {
+            "name": "CREST",
+            "scope": "Penetration testing",
+            "description": "An accreditation body for companies and people who carry out security testing."
+          }
+        ],
+        "noteLabel": "Note",
+        "note": "Placeholder badges. Publish only the certifications the company currently holds, with certificate numbers and expiry dates."
+      }
+    },
+    "services": {
+      "metadata": {
+        "title": "Services",
+        "description": "Managed SOC, threat detection, cloud, network and endpoint security, testing, compliance and training."
+      },
+      "banner": {
+        "eyebrow": "Our Services",
+        "title": "Every layer. One team.",
+        "intro": "Ten services that work together, run by the same people.",
+        "image": "/images/services/threat.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Services"
+          }
+        ]
+      }
+    },
+    "serviceDetail": {
+      "eyebrow": "Service",
+      "parent": {
+        "label": "Services",
+        "url": "/services"
+      },
+      "button": {
+        "label": "Book Free Audit",
+        "url": "/audit"
+      },
+      "overview": {
+        "eyebrow": "Overview",
+        "title": "What we do for you."
+      },
+      "features": {
+        "eyebrow": "What is included",
+        "title": "Built in, not bolted on."
+      },
+      "more": {
+        "eyebrow": "More services",
+        "title": "Add another layer."
+      }
+    },
+    "industries": {
+      "metadata": {
+        "title": "Industries",
+        "description": "Security for banking, healthcare, retail, logistics and government."
+      },
+      "banner": {
+        "eyebrow": "Industries",
+        "title": "Built for your world.",
+        "intro": "Every industry is attacked differently. We defend each one accordingly.",
+        "image": "/images/industries/logistics.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Industries"
+          }
+        ]
+      },
+      "button": {
+        "label": "Check your exposure",
+        "url": "/audit"
+      }
+    },
+    "work": {
+      "metadata": {
+        "title": "Case Studies",
+        "description": "Real attacks and what happened next."
+      },
+      "banner": {
+        "eyebrow": "Our Work",
+        "title": "Real attacks. Real results.",
+        "image": "/images/industries/retail.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Work"
+          }
+        ]
+      }
+    },
+    "workDetail": {
+      "parent": {
+        "label": "Work",
+        "url": "/work"
+      },
+      "challengeTitle": "The challenge",
+      "actionTitle": "What we did",
+      "more": {
+        "eyebrow": "More work",
+        "title": "Keep reading."
+      }
+    },
+    "gallery": {
+      "metadata": {
+        "title": "Gallery",
+        "description": "Inside the Kavexa security operations centre."
+      },
+      "banner": {
+        "eyebrow": "Gallery",
+        "title": "Inside the watch floor.",
+        "image": "/images/home/hero.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Gallery"
+          }
+        ]
+      },
+      "imageAlt": "Kavexa security operations",
+      "images": [
+        "/images/home/hero.jpg",
+        "/images/common/stats-servers.jpg",
+        "/images/home/why-corridor.jpg",
+        "/images/about/analyst.jpg",
+        "/images/services/endpoint.jpg",
+        "/images/services/pentest.jpg",
+        "/images/services/threat.jpg",
+        "/images/services/cloud.jpg",
+        "/images/industries/logistics.jpg"
+      ]
+    },
+    "insights": {
+      "metadata": {
+        "title": "Insights",
+        "description": "Threat reports and practical security guides."
+      },
+      "banner": {
+        "eyebrow": "Insights",
+        "title": "Stay one step ahead.",
+        "intro": "Threat reports and practical guides from our analysts.",
+        "image": "/images/insights/phishing.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Insights"
+          }
+        ]
+      }
+    },
+    "insightDetail": {
+      "parent": {
+        "label": "Insights",
+        "url": "/insights"
+      },
+      "more": {
+        "eyebrow": "Keep reading",
+        "title": "More insights."
+      }
+    },
+    "contact": {
+      "metadata": {
+        "title": "Contact",
+        "description": "Talk to a security expert."
+      },
+      "banner": {
+        "eyebrow": "Contact",
+        "title": "Talk to an expert.",
+        "intro": "Tell us what is on your mind. A security specialist replies, not a sales bot.",
+        "image": "/images/gallery/meeting.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Contact"
+          }
+        ]
+      },
+      "info": [
+        {
+          "label": "Email",
+          "value": "hello@kavexa.example"
+        },
+        {
+          "label": "Security Operations",
+          "value": "Bengaluru, India"
+        },
+        {
+          "label": "Hours",
+          "value": "24 hours a day, 7 days a week"
+        },
+        {
+          "label": "Under attack?",
+          "value": "Write “URGENT” in the subject line."
+        }
+      ],
+      "form": {
+        "subject": "Website enquiry",
+        "submit": "Send message"
+      },
+      "map": {
+        "eyebrow": "Find us",
+        "title": "Our Bengaluru operations.",
+        "src": "https://www.google.com/maps?q=Bengaluru&z=12&output=embed",
+        "label": "Open in Google Maps",
+        "url": "https://www.google.com/maps/search/?api=1&query=Bengaluru%2C+India"
+      }
+    },
+    "audit": {
+      "metadata": {
+        "title": "Free Audit",
+        "description": "A free 30 minute security audit."
+      },
+      "banner": {
+        "eyebrow": "Free Audit",
+        "title": "Is your business safe right now?",
+        "intro": "Find out in 30 minutes. Free.",
+        "image": "/images/common/cta-map.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Free Audit"
+          }
+        ]
+      },
+      "checks": {
+        "eyebrow": "What we check",
+        "title": "Your quick health check.",
+        "items": [
+          "Email protection and spoofing settings",
+          "Admin accounts and multi-factor login",
+          "Public cloud storage and open ports",
+          "Backup and recovery readiness",
+          "A written list of what to fix first"
+        ]
+      },
+      "form": {
+        "subject": "Free audit request",
+        "submit": "Book my free audit"
+      },
+      "steps": {
+        "eyebrow": "What happens next",
+        "title": "Four simple steps.",
+        "items": [
+          {
+            "title": "Book",
+            "description": "Send the form and pick a time."
+          },
+          {
+            "title": "Review",
+            "description": "A 30 minute call with an analyst."
+          },
+          {
+            "title": "Report",
+            "description": "A short summary of your biggest risks."
+          },
+          {
+            "title": "Decide",
+            "description": "Fix it yourself or let us. No pressure."
+          }
+        ]
+      }
+    },
+    "pricing": {
+      "metadata": {
+        "title": "Pricing",
+        "description": "Monthly security plans with no long-term contract."
+      },
+      "banner": {
+        "eyebrow": "Pricing",
+        "title": "Simple monthly plans.",
+        "intro": "No long-term contract. Each plan is priced to the size of your team.",
+        "image": "/images/about/analyst.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Pricing"
+          }
+        ]
+      },
+      "button": {
+        "label": "Get a quote",
+        "url": "/contact"
+      },
+      "plans": [
+        {
+          "name": "Essential",
+          "audience": "Small teams getting protected.",
+          "price": "Custom quote",
+          "featured": false,
+          "features": [
+            "Endpoint protection",
+            "Email and phishing defence",
+            "Business-hours support",
+            "Monthly report"
+          ]
+        },
+        {
+          "name": "Business",
+          "audience": "Growing companies that need 24/7 cover.",
+          "price": "Custom quote",
+          "featured": true,
+          "features": [
+            "Everything in Essential",
+            "24/7 Managed SOC",
+            "Cloud and identity security",
+            "Security training"
+          ]
+        },
+        {
+          "name": "Enterprise",
+          "audience": "Regulated and multi-site organisations.",
+          "price": "Custom quote",
+          "featured": false,
+          "features": [
+            "Everything in Business",
+            "Penetration testing",
+            "Compliance and audit support",
+            "Named incident lead"
+          ]
+        }
+      ]
+    },
+    "help": {
+      "metadata": {
+        "title": "Help Centre",
+        "description": "Answers to common questions and service status."
+      },
+      "banner": {
+        "eyebrow": "Help Centre",
+        "title": "Questions, answered.",
+        "image": "/images/home/why-corridor.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Help Centre"
+          }
+        ]
+      },
+      "status": {
+        "eyebrow": "Status",
+        "title": "Service status.",
+        "state": "Operational",
+        "systems": [
+          "Monitoring platform",
+          "Alerting and notifications",
+          "Customer dashboard",
+          "Backup service"
+        ],
+        "note": "Sample status shown. Connect this list to your monitoring tool before launch."
+      }
+    },
+    "privacy": {
+      "metadata": {
+        "title": "Privacy Policy"
+      },
+      "banner": {
+        "eyebrow": "Legal",
+        "title": "Privacy Policy",
+        "intro": "Last updated 14 December 2026",
+        "image": "/images/common/stats-servers.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Privacy"
+          }
+        ]
+      },
+      "content": [
+        {
+          "heading": "What we collect",
+          "text": "The details you send us through forms or email, such as your name, work email, company and message."
+        },
+        {
+          "heading": "How we use it",
+          "text": "To reply to you, deliver services you ask for and meet legal obligations. We do not sell personal data."
+        },
+        {
+          "heading": "How long we keep it",
+          "text": "Only as long as needed for the purpose it was collected, or as the law requires."
+        },
+        {
+          "heading": "Your rights",
+          "text": "You can ask to see, correct or delete your personal data, and withdraw consent at any time."
+        },
+        {
+          "heading": "Cookies",
+          "text": "This website does not set advertising cookies. If analytics are added, this section must be updated and consent collected where required."
+        },
+        {
+          "heading": "Contact",
+          "text": "Write to hello@kavexa.example with any privacy question."
+        }
+      ]
+    },
+    "terms": {
+      "metadata": {
+        "title": "Terms of Service"
+      },
+      "banner": {
+        "eyebrow": "Legal",
+        "title": "Terms of Service",
+        "intro": "Last updated 14 December 2026",
+        "image": "/images/common/stats-servers.jpg",
+        "breadcrumbs": [
+          {
+            "label": "Terms"
+          }
+        ]
+      },
+      "content": [
+        {
+          "heading": "Using this website",
+          "text": "Content is provided for general information and may change without notice."
+        },
+        {
+          "heading": "Services",
+          "text": "Security services are governed by the written agreement signed with each customer."
+        },
+        {
+          "heading": "Acceptable use",
+          "text": "Do not probe, disrupt or attempt unauthorised access to this website or our systems."
+        },
+        {
+          "heading": "Intellectual property",
+          "text": "The name, logo and content of this site belong to Kavexa unless stated otherwise."
+        },
+        {
+          "heading": "Liability",
+          "text": "No security service can remove all risk. Limits of liability are set out in customer agreements."
+        },
+        {
+          "heading": "Governing law",
+          "text": "These terms are governed by the laws of India."
+        }
+      ]
+    },
+    "missionVision": {
+      "metadata": {
+        "title": "Mission & Vision",
+        "description": "Why Kavexa exists and where we are heading."
+      },
+      "banner": {
+        "eyebrow": "Mission & Vision",
+        "title": "Why we watch the night.",
+        "intro": "What we do today, and the future we are working towards.",
+        "image": "/images/home/dashboard.jpg",
+        "breadcrumbs": [
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Mission & Vision"
+          }
+        ]
+      },
+      "statements": {
+        "items": [
+          {
+            "eyebrow": "Our Mission",
+            "title": "Stop attacks before they become headlines.",
+            "description": "We give every business, large or small, the kind of security team that used to be affordable only to a few.",
+            "image": "/images/gallery/analyst.jpg",
+            "points": [
+              "Watch every system, day and night",
+              "Explain risk in plain language",
+              "Respond in minutes, not days"
+            ]
+          },
+          {
+            "eyebrow": "Our Vision",
+            "title": "A country where business never fears the next click.",
+            "description": "We want strong security to be a normal part of running a company, not a luxury or an afterthought.",
+            "image": "/images/about/analyst.jpg",
+            "points": [
+              "Security that small teams can use",
+              "Skilled defenders trained in India",
+              "Trust that is earned every month"
+            ]
+          }
+        ]
+      },
+      "goals": {
+        "eyebrow": "The road ahead",
+        "title": "What we are working towards.",
+        "items": [
+          {
+            "year": "2027",
+            "title": "Faster response",
+            "description": "Bring the median time to contain an attack under ten minutes."
+          },
+          {
+            "year": "2028",
+            "title": "Security academy",
+            "description": "Train a new batch of analysts every quarter."
+          },
+          {
+            "year": "2030",
+            "title": "5,000 companies",
+            "description": "Protect five thousand businesses without losing the personal touch."
+          }
+        ]
+      }
+    },
+    "awards": {
+      "metadata": {
+        "title": "Awards",
+        "description": "Recognition for our security operations and research."
+      },
+      "banner": {
+        "eyebrow": "Awards",
+        "title": "Recognised for the quiet work.",
+        "intro": "Good security is invisible. These are the moments someone noticed.",
+        "image": "/images/gallery/meeting.jpg",
+        "breadcrumbs": [
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Awards"
+          }
+        ]
+      },
+      "awards": {
+        "eyebrow": "Recognition",
+        "title": "Awards and honours.",
+        "note": "Sample entries. Replace them with your own awards in data/data.json.",
+        "items": [
+          {
+            "year": "2026",
+            "title": "Managed Security Service of the Year",
+            "by": "Sample Cyber Awards",
+            "description": "For round-the-clock response across fintech and healthcare clients."
+          },
+          {
+            "year": "2025",
+            "title": "Best Threat Research",
+            "by": "Sample Security Summit",
+            "description": "For tracing a phishing campaign aimed at small businesses."
+          },
+          {
+            "year": "2025",
+            "title": "Great Place for Defenders",
+            "by": "Sample Workplace Index",
+            "description": "For training, shift design and career growth."
+          },
+          {
+            "year": "2024",
+            "title": "Compliance Partner of the Year",
+            "by": "Sample Trust Forum",
+            "description": "For helping clients prepare for data protection law."
+          },
+          {
+            "year": "2023",
+            "title": "Rising Security Company",
+            "by": "Sample Tech Council",
+            "description": "For doubling the team while keeping response times low."
+          },
+          {
+            "year": "2022",
+            "title": "Community Service Award",
+            "by": "Sample Industry Body",
+            "description": "For free security workshops for small shops and schools."
+          }
+        ]
+      }
+    },
+    "partners": {
+      "metadata": {
+        "title": "Partners",
+        "description": "The technology, consulting and reseller partners we work with."
+      },
+      "banner": {
+        "eyebrow": "Partners",
+        "title": "Stronger together.",
+        "intro": "We work with platforms, consultants and resellers so your defence has no gaps.",
+        "image": "/images/industries/logistics.jpg",
+        "breadcrumbs": [
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Partners"
+          }
+        ]
+      },
+      "partners": {
+        "eyebrow": "Our network",
+        "title": "Who we work with.",
+        "note": "Sample partners. Replace them with your own in data/data.json.",
+        "items": [
+          {
+            "code": "NS",
+            "name": "Nimbus Stack",
+            "type": "Technology",
+            "description": "Cloud hosting and workload protection."
+          },
+          {
+            "code": "IG",
+            "name": "IdentiGate",
+            "type": "Technology",
+            "description": "Single sign-on and multi-factor login."
+          },
+          {
+            "code": "EP",
+            "name": "EndPoint One",
+            "type": "Technology",
+            "description": "Laptop and server monitoring."
+          },
+          {
+            "code": "LB",
+            "name": "LedgerBridge",
+            "type": "Consulting",
+            "description": "Audit readiness for finance teams."
+          },
+          {
+            "code": "CA",
+            "name": "Clause & Co",
+            "type": "Consulting",
+            "description": "Data protection and contract advice."
+          },
+          {
+            "code": "WR",
+            "name": "WestRiver IT",
+            "type": "Reseller",
+            "description": "Local setup and support for growing firms."
+          }
+        ]
+      },
+      "become": {
+        "eyebrow": "Partner with us",
+        "title": "Bring your clients better security.",
+        "button": {
+          "label": "Talk to us",
+          "url": "/contact"
+        },
+        "items": [
+          {
+            "title": "Shared revenue",
+            "description": "A clear share on every account you bring."
+          },
+          {
+            "title": "Training included",
+            "description": "Your team learns alongside our analysts."
+          },
+          {
+            "title": "You stay in charge",
+            "description": "The client relationship stays with you."
+          }
+        ]
+      }
+    },
+    "whyChoose": {
+      "metadata": {
+        "title": "Why Choose Us",
+        "description": "What makes Kavexa different from a typical security vendor."
+      },
+      "banner": {
+        "eyebrow": "Why Choose Us",
+        "title": "People who answer at 3 a.m.",
+        "intro": "Tools find signals. Our people decide what to do about them.",
+        "image": "/images/home/why-corridor.jpg",
+        "breadcrumbs": [
+          {
+            "label": "About",
+            "url": "/about"
+          },
+          {
+            "label": "Why Choose Us"
+          }
+        ]
+      },
+      "compare": {
+        "eyebrow": "The difference",
+        "title": "Kavexa vs a typical vendor.",
+        "us": "Kavexa",
+        "them": "Typical vendor",
+        "rows": [
+          {
+            "point": "Who watches alerts",
+            "us": "Analysts on shift 24/7",
+            "them": "Email queue, office hours"
+          },
+          {
+            "point": "When an attack starts",
+            "us": "We contain it, then call you",
+            "them": "You get a ticket number"
+          },
+          {
+            "point": "Reports",
+            "us": "Plain language every month",
+            "them": "Raw logs and jargon"
+          },
+          {
+            "point": "Contract",
+            "us": "Monthly, leave any time",
+            "them": "Multi-year lock-in"
+          },
+          {
+            "point": "Testing your defences",
+            "us": "Our red team attacks yearly",
+            "them": "Extra project, extra bill"
+          }
+        ]
+      }
+    },
+    "teamDetail": {
+      "parent": {
+        "label": "Team",
+        "url": "/team"
+      },
+      "image": "/images/gallery/meeting.jpg",
+      "focusTitle": "Focus areas",
+      "experienceLabel": "Experience",
+      "more": {
+        "eyebrow": "Leadership",
+        "title": "Meet the others."
+      }
+    }
+  }
+}
