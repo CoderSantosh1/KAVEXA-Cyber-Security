@@ -13,10 +13,10 @@ export default function FaqSection({ data, faqs }: { data: FaqData; faqs: FaqIte
           <h2 className="h-lg mt-5"><Lines lines={data.titleLines} /></h2>
           <p className="mt-6 text-muted">{data.description}</p>
           <div className="relative isolate mt-8 flex min-h-80 flex-col justify-between gap-16 overflow-hidden rounded-3xl p-6">
-            <Cover src={data.image} sizes="(min-width:1024px) 35vw, 100vw" className="-z-20" />
-            <span className="absolute inset-0 -z-10"><Shade /></span>
+            {/* <Cover src={data.image} sizes="(min-width:1024px) 35vw, 100vw" className="-z-20" /> */}
+            {/* <span className="absolute inset-0 -z-10"><Shade /></span> */}
             <Button href={data.button.url} className="w-fit">{data.button.label}</Button>
-            <div><p className="font-display text-2xl">{data.cardTitle}</p><p className="mt-1 text-sm text-white/65">{data.cardText}</p></div>
+            {/* <div><p className="font-display text-2xl">{data.cardTitle}</p><p className="mt-1 text-sm text-white/65">{data.cardText}</p></div> */}
           </div>
         </div>
         <FaqAccordion faqs={faqs} />
