@@ -13,7 +13,7 @@ import CtaBanner from "@/components/sections/CTA/CtaBanner";
 import { collections, pages, sections } from "@/data";
 
 export default function HomePage() {
-  const { hero, services, industries, work, insights } = pages.home;
+  const { hero, services, work, insights } = pages.home;
 
   return (
     <>
