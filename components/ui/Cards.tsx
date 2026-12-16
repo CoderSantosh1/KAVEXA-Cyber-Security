@@ -41,7 +41,7 @@ export function PostCard({ post, className = "", large = false }: { post: Post }
       <span className="glass inline-flex w-fit items-center gap-2 rounded-full px-3.5 py-1.5 text-xs"><span className="size-1.5 rounded-full bg-cyan" />{post.tag}</span>
       <span>
         <span className={`block font-display leading-snug tracking-tight ${large ? "text-2xl lg:text-3xl" : "text-lg"}`}>{post.title}</span>
-        <span className="mt-3 block text-xs text-white/65">{post.date} · {post.time} · {post.read}</span>
+        <span className="mt-3 block text-xs text-white/65">{post.date}</span>
       </span>
     </Link>
   );
