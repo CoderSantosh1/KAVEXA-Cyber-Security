@@ -1209,25 +1209,25 @@
         "the people we protect."
       ],
       "items": [
-        {
-          "quote": "“Three real attacks stopped in month one.”",
-          "name": "Ananya Rao",
-          "role": "CTO, Northwind Retail",
-          "image": "/images/testimonials/ananya.jpg"
-        },
-        {
-          "quote": "“Our audit passed first time. Finally.”",
-          "name": "Vikram Shah",
-          "role": "CFO, Lumora Finance",
-          "image": "/images/testimonials/vikram.jpg"
-        },
-        {
-          "quote": "“They answer at 3 AM. Every time.”",
-          "name": "Meera Iyer",
-          "role": "COO, Helixa Health",
-          "image": "/images/testimonials/meera.jpg"
-        }
-      ]
+          {
+            "quote": "“Three real attacks stopped in month one. Their proactive monitoring helped us identify suspicious activity before it could impact our business. We finally have confidence that our systems and customer data are protected.”",
+            "name": "Ananya Rao",
+            "role": "CTO, Northwind Retail",
+            "image": "/images/testimonials/ananya.jpg"
+          },
+          {
+            "quote": "“Our audit passed first time. Finally. Their team helped us streamline compliance, strengthen our security policies, and prepare all the required documentation. The entire audit process was smoother than we ever expected.”",
+            "name": "Vikram Shah",
+            "role": "CFO, Lumora Finance",
+            "image": "/images/testimonials/vikram.jpg"
+          },
+          {
+            "quote": "“They answer at 3 AM. Every time. Whenever an issue comes up, their support team responds quickly and helps us resolve it without unnecessary delays. Having a reliable security partner available around the clock makes all the difference.”",
+            "name": "Meera Iyer",
+            "role": "COO, Helixa Health",
+            "image": "/images/testimonials/meera.jpg"
+          }
+        ]
     },
     "faq": {
       "eyebrow": "FAQ",
